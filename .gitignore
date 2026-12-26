@@ -1,0 +1,32 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local machine configuration
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local-only research and subscription secrets (never commit these)
+_research/
+*.log
+live-sub.json
+local-subscription.txt
+live-configs/
+
+# Local release signing secrets — never commit
+keystore.properties
+*.jks
+*.keystore
+app/*.jks
+docs/SIGNING.md

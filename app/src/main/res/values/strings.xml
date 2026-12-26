@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artisha Connect</string>
+    <string name="shortcut_connect_short">Подключить VPN</string>
+    <string name="shortcut_connect_long">Подключить Artisha Connect</string>
+    <string name="shortcut_disconnect_short">Отключить VPN</string>
+    <string name="shortcut_disconnect_long">Отключить Artisha Connect</string>
+</resources>

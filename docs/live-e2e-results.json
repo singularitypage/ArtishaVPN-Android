@@ -1,0 +1,44 @@
+[
+  {
+    "config": "config-hysteria2-447.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-trojan-449.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-tuic-446.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-vless-7443.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-vless-8443.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-vless-8450.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  },
+  {
+    "config": "config-vless-9443.json",
+    "exit_ip": "141.98.162.101",
+    "status": "OK",
+    "error": ""
+  }
+]

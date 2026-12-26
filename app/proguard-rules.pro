@@ -1,0 +1,8 @@
+-keep class io.nekohasekai.libbox.** { *; }
+-keep class go.** { *; }
+-keepclassmembers class io.nekohasekai.libbox.** { *; }
+-keepclassmembers class go.** { *; }
+-dontwarn io.nekohasekai.libbox.**
+-dontwarn go.**
+-dontwarn kotlinx.coroutines.**
+-keep class com.artisha.vpn.rust.RustCore { *; }

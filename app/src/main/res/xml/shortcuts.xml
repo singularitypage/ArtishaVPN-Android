@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="connect"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_connect_short"
+        android:shortcutLongLabel="@string/shortcut_connect_long">
+        <intent
+            android:action="com.artisha.vpn.action.SHORTCUT_CONNECT"
+            android:targetPackage="com.artisha.vpn"
+            android:targetClass="com.artisha.vpn.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="disconnect"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_disconnect_short"
+        android:shortcutLongLabel="@string/shortcut_disconnect_long">
+        <intent
+            android:action="com.artisha.vpn.action.SHORTCUT_DISCONNECT"
+            android:targetPackage="com.artisha.vpn"
+            android:targetClass="com.artisha.vpn.MainActivity" />
+    </shortcut>
+</shortcuts>
